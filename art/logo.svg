@@ -1,0 +1,6 @@
+ <svg viewBox="0 0 540 410" aria-hidden="true" class="logo">
+ <defs><g id="letter"><text x="25" y="154" style="font-size:137px" textLength="495" lengthAdjust="spacingAndGlyphs">REICHMAN</text><text x="47" y="304" textLength="444" lengthAdjust="spacingAndGlyphs">RUSH</text></g></defs>
+ <g transform="rotate(-6 270 205) skewX(-6) translate(18 0)">
+ <use href="#letter" class="outline" y="14"/><use href="#letter" class="edge" y="8"/><use href="#letter" class="outline"/><use href="#letter" class="letters"/>
+ <g transform="translate(82 356) rotate(-5)"><text class="city" x="0" y="0" textLength="365" lengthAdjust="spacingAndGlyphs">Herzliya</text><path d="M22 25Q173 1 367 12Q242 13 11 36L25 29L3 31Z" class="flick"/></g>
+ </g></svg>

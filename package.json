@@ -1,0 +1,27 @@
+{
+  "name": "reichman-rush-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "esbuild film.mjs --bundle --target=es2022 --outfile=build/film.js",
+    "test": "node --test tests.mjs evidence/campus-layout.test.ts",
+    "render": "bash render.sh",
+    "proofs": "node shoot.mjs 1.8,3.9,7.9,14,19,21.8,24.5,26.9,28.9 1280 build/proofs",
+    "verify": "node playback.mjs build/Astra-Tools-Preview.mp4 build/Astra-Tools.mp4"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.64.1",
+    "typescript": "^7.0.2"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  }
+}

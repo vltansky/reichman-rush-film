@@ -1,0 +1,16 @@
+node_modules/
+build/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+*.log
+*.pem
+*.key
+*.mp4
+*.wav
+*.zip
+*.html
+*.har
+*.local

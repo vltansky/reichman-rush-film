@@ -1,0 +1,7 @@
+:root{--green:oklch(.88 .16 153);--pink:oklch(.7 .24 355);--yellow:oklch(.91 .17 91);--ink:oklch(.184 .033 271);--white:oklch(1 0 0);--shade:oklch(.15 .035 270/.88);color:var(--white);background:var(--ink);font:600 17px barlow,Arial,sans-serif;--pad:clamp(18px,3vw,55px)}
+.logo{width:100%;overflow:visible;display:block;filter:drop-shadow(0 5px 2px oklch(.08 .03 283/.34));font:400 161px anton,sans-serif;letter-spacing:-.022em;stroke-linejoin:round}
+.outline,.edge{stroke:var(--ink);stroke-width:23;fill:var(--ink)}
+.edge{stroke:var(--ink);stroke-width:8;fill:var(--green)}
+.letters{fill:var(--white);stroke:var(--ink);stroke-width:4}
+.city,.flick{fill:var(--pink);stroke:var(--ink);stroke-width:14;paint-order:stroke;font:400 116px yellowtail,cursive;letter-spacing:0}
+.flick{stroke-width:7}
